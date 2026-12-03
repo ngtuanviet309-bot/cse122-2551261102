@@ -1,0 +1,176 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 0;
+    min-height: 100vh;
+
+    font-family: Arial, "Segoe UI", sans-serif;
+    letter-spacing: normal;
+    word-spacing: normal;
+
+    background: linear-gradient(
+        180deg,
+        #7ec8e3,
+        #0a5c8a
+    );
+}
+
+
+/* ==============================
+   2. KHUNG BAI VIET
+================================= */
+
+article {
+    width: 85%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 25px;
+
+    background: #f5faff;
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ==============================
+   3. TIEU DE
+================================= */
+
+h1 {
+    text-align: center;
+
+    color: #0b3d5c;
+    font-size: 28px;
+    font-weight: bold;
+
+    margin-top: 0;
+    margin-bottom: 25px;
+
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+
+/* ==============================
+   4. DOAN DAN NHAP (SAPO)
+================================= */
+
+.sapo {
+    background-color: #0b3d5c;
+    color: #ffffff;
+
+    font-size: 18px;
+    font-style: italic;
+
+    padding: 14px 18px;
+    border-radius: 6px;
+
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+/* ==============================
+   5. HINH ANH NOI BEN PHAI
+================================= */
+
+.anh-vinh {
+    width: 34%;
+    height: auto;
+
+    float: right;
+
+    margin: 0 0 15px 20px;
+
+    border-radius: 8px;
+}
+
+
+/* ==============================
+   6. DOAN THAN BAI
+================================= */
+
+.than-bai {
+    font-family: Arial, "Segoe UI", sans-serif;
+
+    font-size: 17px;
+    color: #222222;
+
+    line-height: 1.7;
+    text-align: justify;
+
+    letter-spacing: normal;
+    word-spacing: normal;
+
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   7. CHU CAI DAU DOAN (DROP CAP)
+================================= */
+
+.than-bai::first-letter {
+    font-size: 3rem;
+    font-weight: bold;
+
+    color: #0b3d5c;
+
+    float: left;
+    line-height: 0.85;
+
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+
+/* ==============================
+   8. XU LY FLOAT
+================================= */
+
+article::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
+/* ==============================
+   9. RESPONSIVE - DIEN THOAI
+================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 0;
+    }
+
+    article {
+        width: 94%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .sapo {
+        font-size: 16px;
+    }
+
+    .than-bai {
+        font-size: 16px;
+    }
+
+    .anh-vinh {
+        width: 100%;
+        float: none;
+        margin: 10px 0;
+    }
+}
