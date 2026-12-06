@@ -1,0 +1,71 @@
+/* ===== Thiết lập chung ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: "Times New Roman", Times, "Noto Serif", "DejaVu Serif", serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+}
+
+article {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* ===== Tiêu đề chính 2 dòng ===== */
+h1 {
+  margin: 0;
+  color: #1565C0;
+  font-size: 26px;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.7em;
+}
+
+/* ===== Ảnh toàn cảnh ===== */
+.anh-banner {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+/* ===== Đoạn văn ===== */
+p {
+  margin: 0 0 16px;
+  text-align: justify;
+}
+
+/* Drop cap: chữ cái đầu mỗi đoạn */
+p::first-letter {
+  float: left;
+  color: #C62828;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.85;
+  padding: 0.1rem 0.35rem 0 0;
+}
+
+/* ===== Thanh tiêu đề phụ ===== */
+.thanh-tieu-de-phu {
+  margin: 16px 0;
+  padding: 8px 12px;
+  background-color: #1565C0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: normal;
+  text-align: right;
+}
