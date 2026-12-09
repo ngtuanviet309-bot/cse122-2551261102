@@ -38,8 +38,11 @@ cse122-2551261102/
 | `src="images/traucau.jpg"` | Tìm tệp `traucau.jpg` trong thư mục `images` cạnh `index.html`. |
 
 Khi màn hình rộng từ `640px` trở xuống, menu chuyển lên phía trên và cột ảnh thu nhỏ để vừa màn hình.
-Author/Contact
-Họ và tên: Nguyễn Tuấn Việt
-Mã sinh viên: 2551261102
-Lớp: 67TTNT1
-Email: ngtuanviet309@gmail.com
+
+## Author/Contact
+
+- Họ và tên: Nguyễn Tuấn Việt
+- Mã sinh viên: 2551261102
+- Lớp: 67TTNT1
+- Email: ngtuanviet309@gmail.com
+
