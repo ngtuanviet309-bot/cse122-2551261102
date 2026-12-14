@@ -1,0 +1,144 @@
+body {
+  background: #f4f7fb;
+  color: #171e26;
+  font-family: Arial, sans-serif;
+}
+
+.travel-container {
+  width: calc(100% - 40px);
+  max-width: 1116px;
+  padding-inline: 0;
+}
+
+.travel-navbar {
+  min-height: 56px;
+  background: #026efd;
+  --bs-navbar-padding-y: 0;
+}
+
+.travel-navbar .navbar-brand {
+  color: white;
+  font-size: 20px;
+}
+
+.travel-navbar .nav-link {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: #d9e9ff;
+  padding-inline: 9px;
+}
+
+.travel-navbar .nav-link.active,
+.travel-navbar .nav-link:hover {
+  color: white;
+}
+
+.travel-navbar .navbar-toggler {
+  min-width: 44px;
+  min-height: 44px;
+  color: white;
+}
+
+.travel-navbar .navbar-toggler .bi {
+  font-size: 24px;
+}
+
+.travel-main {
+  padding-block: 48px 72px;
+}
+
+.travel-hero {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 264px;
+  padding: 32px 16px;
+  margin-bottom: 24px;
+  background: white;
+  border-radius: 8px;
+}
+
+.travel-hero h1 {
+  margin: 0 0 12px;
+  color: #026efd;
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.12;
+}
+
+.travel-hero p {
+  margin: 0 0 24px;
+  font-size: 20px;
+}
+
+.travel-hero .btn-solid {
+  min-height: 48px;
+  padding-inline: 16px;
+  background: #026efd;
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.travel-grid {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+}
+
+.travel-grid .card {
+  overflow: hidden;
+  border: 1px solid #d5d9df;
+  border-radius: 6px;
+  background: white;
+  color: #171e26;
+}
+
+/* Co giãn theo chiều rộng thẻ và giữ tỷ lệ riêng của ảnh. */
+.destination-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.travel-grid .card-body {
+  padding: 16px;
+}
+
+.travel-grid .card-title {
+  color: #171e26;
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.travel-grid .card-text {
+  color: #171e26;
+  margin-bottom: 0;
+  font-size: 16px;
+}
+
+.travel-grid .btn-outline {
+  padding: 4px 8px;
+  border-color: #026efd;
+  color: #026efd;
+  font-size: 14px;
+}
+
+.travel-grid .btn-outline:hover {
+  background: #026efd;
+  color: white;
+}
+
+.travel-footer {
+  padding-block: 18px;
+  background: #191f25;
+  color: white;
+  font-size: 14px;
+}
+
+@media (width < 768px) {
+  .travel-main { padding-block: 24px 40px; }
+  .travel-hero { min-height: 220px; }
+  .travel-hero p { font-size: 17px; }
+  .travel-grid .btn-outline { min-height: 44px; }
+}
