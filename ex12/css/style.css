@@ -1,0 +1,152 @@
+/* ===== Nền trang & khung chính ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Arial, "Helvetica Neue", "Noto Sans", sans-serif;
+  font-size: 16px;
+  color: #222;
+  background-color: #e9edf3;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Tờ lịch bloc ===== */
+.to-lich {
+  padding: 16px 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  text-align: center;
+}
+
+.nam {
+  color: #C62828;
+  font-size: 14px;
+}
+
+.thang {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+.ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.thu {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+/* ===== Dòng lời chào ===== */
+.chao {
+  margin: 16px 0;
+  color: #C62828;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+}
+
+/* ===== Biểu mẫu tra cứu ===== */
+#form-lich {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 10px;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 15px;
+}
+
+.field input {
+  width: 72px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  text-align: center;
+}
+
+.field input:focus {
+  outline: 2px solid #1565C0;
+  border-color: #1565C0;
+}
+
+.btn-print {
+  padding: 10px 16px;
+  white-space: nowrap;
+  border: 0;
+  border-radius: 6px;
+  background-color: #546E7A;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-print:hover {
+  background-color: #455A64;
+}
+
+/* ===== Thông báo lỗi ===== */
+.thong-bao:empty {
+  display: none;
+}
+
+.thong-bao {
+  margin: 12px 0 0;
+  color: #C62828;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== Responsive: màn hình nhỏ ===== */
+@media (max-width: 460px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .khung-bai {
+    padding: 16px;
+  }
+
+  .field input {
+    width: 64px;
+  }
+
+  .btn-print {
+    width: 100%;
+  }
+}
