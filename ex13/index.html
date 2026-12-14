@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đồng hồ số điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-bai">
+    <!-- Khung đồng hồ nền đen: hh : mm : ss -->
+    <div class="clock" id="clock" role="timer" aria-label="Đồng hồ số">
+      <img id="hour-tens"   class="digit" src="images/00.gif" alt="0">
+      <img id="hour-ones"   class="digit" src="images/00.gif" alt="0">
+      <img class="colon" src="images/haicham.gif" alt=":">
+      <img id="minute-tens" class="digit" src="images/00.gif" alt="0">
+      <img id="minute-ones" class="digit" src="images/00.gif" alt="0">
+      <img class="colon" src="images/haicham.gif" alt=":">
+      <img id="second-tens" class="digit" src="images/00.gif" alt="0">
+      <img id="second-ones" class="digit" src="images/00.gif" alt="0">
+    </div>
+
+    <!-- Lời chào theo giờ hệ thống -->
+    <p class="greeting" id="greeting">Chào buổi sáng</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
