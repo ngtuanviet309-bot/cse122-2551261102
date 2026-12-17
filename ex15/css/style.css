@@ -1,0 +1,141 @@
+/* ===== Thiết lập chung ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 12px;
+  display: grid;
+  place-items: center;
+  font-family: Arial, "Helvetica Neue", "Noto Sans", sans-serif;
+  background-color: #dfe3ea;
+}
+
+main {
+  width: 100%;
+}
+
+/* Tiêu đề chỉ dành cho trình đọc màn hình */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ===== Vỏ máy tính ===== */
+.may-tinh {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Màn hình hiển thị ===== */
+.man-hinh {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background-color: #022c22;
+  color: #4ade80;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  text-align: right;
+}
+
+.phep-tinh {
+  min-height: 1.5em;
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.8;
+  overflow-wrap: anywhere;
+}
+
+.ket-qua {
+  font-size: 34px;
+  line-height: 1.3;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* ===== Bàn phím lưới 4 cột × 5 hàng ===== */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 16px 0;
+  border: 0;
+  border-radius: 10px;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  transition: filter 0.1s, transform 0.1s;
+}
+
+.btn:hover {
+  filter: brightness(1.15);
+}
+
+.btn:active,
+.btn.pressed {
+  transform: scale(0.95);
+  filter: brightness(1.3);
+}
+
+.btn:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+/* Nút số 0-9 và dấu chấm */
+.btn-num {
+  background-color: #25313f;
+}
+
+/* Nút 0 kéo dài 2 cột */
+.span-2 {
+  grid-column: span 2;
+}
+
+/* Nút phép tính */
+.btn-op {
+  background-color: #0d6efd;
+}
+
+/* Nút C xóa sạch */
+.btn-clear {
+  background-color: #dc2626;
+}
+
+/* Nút = tính kết quả */
+.btn-equals {
+  background-color: #16a34a;
+}
+
+/* ===== Màn hình nhỏ ===== */
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 12px;
+  }
+
+  .keypad {
+    gap: 8px;
+  }
+
+  .ket-qua {
+    font-size: 30px;
+  }
+}
