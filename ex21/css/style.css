@@ -1,0 +1,222 @@
+:root {
+  --bg-page: #f3f4f6;
+  --bg-surface: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #4b5563;
+  --red-primary: #C62828;
+  --red-dark: #8E0000;
+  --banner-text: #ffffff;
+  --topic-bg: #fef08a;
+  --topic-text: #854d0e;
+  --border-color: #e5e7eb;
+  --sample-bg: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  padding: 20px 14px;
+}
+
+.portal-grid {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  gap: 14px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.portal-banner {
+  grid-area: banner;
+  background-color: var(--red-primary);
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--banner-text);
+  border-radius: 8px;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.banner-logo {
+  border-radius: 6px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+}
+
+.banner-title h1 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.banner-title p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.portal-menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--red-primary) 0%, var(--red-dark) 100%);
+  border-radius: 8px;
+  padding: 12px 10px;
+}
+
+.portal-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.portal-menu a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.portal-menu a:hover,
+.portal-menu a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: 700;
+}
+
+.portal-main {
+  grid-area: main;
+  padding: 8px 12px;
+}
+
+.portal-main h2 {
+  color: var(--red-primary);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.topic-bar {
+  background-color: var(--topic-bg);
+  color: var(--topic-text);
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+  display: inline-block;
+}
+
+.exercise-box {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--sample-bg);
+  padding: 18px 20px;
+}
+
+.exercise-prompt {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.exercise-sample {
+  text-align: center;
+  padding: 18px 12px;
+  border: 1px dashed var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-surface);
+}
+
+.sample-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--red-primary);
+  margin-bottom: 6px;
+}
+
+.sample-sub {
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.portal-ads {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.portal-ads img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .portal-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-title h1 {
+    font-size: 22px;
+  }
+
+  .portal-menu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .portal-ads {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-surface: #1e293b;
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --topic-bg: #713f12;
+    --topic-text: #fef08a;
+    --border-color: #334155;
+    --sample-bg: #162032;
+  }
+}
