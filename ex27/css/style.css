@@ -1,0 +1,5 @@
+/* Ảnh trên thẻ cao 175px, cắt gọn không méo hình */
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
