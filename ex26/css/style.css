@@ -1,0 +1,4 @@
+/* Thẻ biểu mẫu rộng tối đa 720px, căn giữa trang bằng .mx-auto */
+.club-card {
+  max-width: 720px;
+}
