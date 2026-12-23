@@ -1,0 +1,10 @@
+/* Nội dung trong .container giới hạn rộng tối đa 900px */
+.container {
+  max-width: 900px;
+}
+
+/* Ảnh trong trình chiếu cao 360px, cắt gọn không méo hình */
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
