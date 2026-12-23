@@ -1,0 +1,43 @@
+:root {
+    --dark-page-bg: #121518;
+    --dark-surface: #1c2128;
+    --dark-text: #e6edf3;
+    --dark-border: #30363d;
+}
+
+.page-link:focus-visible {
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .card {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
