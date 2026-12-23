@@ -1,0 +1,66 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --dark-page-bg: #121518;
+    --dark-sidebar-bg: #0d1117;
+    --dark-surface: #1c2128;
+    --dark-text: #e6edf3;
+    --dark-border: #30363d;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    flex-shrink: 0;
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+}
+
+:is(a, button):focus-visible {
+    outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    main.col {
+        padding: 1rem;
+    }
+
+    .list-group-item {
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .sidebar {
+        background-color: var(--dark-sidebar-bg);
+    }
+
+    .card,
+    .card-header,
+    .list-group-item {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
